@@ -6,3 +6,4 @@ public class myFirstJava {
 }
 
 // this is comment
+// this is second comment
